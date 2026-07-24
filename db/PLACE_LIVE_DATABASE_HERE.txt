@@ -1,0 +1,12 @@
+This folder is intentionally EMPTY.
+
+The live database (bqe.sqlite) must be copied here from the previous
+installation, as described in README_IT_FIRST.txt, step 4.
+
+Do not create a new database and do not copy one from a test machine.
+Doing so would replace every live quotation, user account, approval
+and audit record.
+
+The application will refuse to start while this file is present and
+no database has been copied in. After copying the live database here,
+delete this file.

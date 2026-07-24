@@ -1,0 +1,10 @@
+2026-07-24 21:51:49 ERROR [GO-LIVE] Purge error: database disk image is malformed
+2026-07-24 21:51:49 INFO mAARifa v17 starting on 0.0.0.0:8501
+2026-07-24 21:51:49 INFO Superadmin: mbomet@aar.co.ke
+2026-07-24 21:51:49 INFO Database: C:\Projects\Maarifa_updated\db\bqe.sqlite
+2026-07-24 21:51:49 INFO [BACKUP] Scheduler started — daily at 24h intervals
+2026-07-24 21:57:21 ERROR [GO-LIVE] Purge error: database disk image is malformed
+2026-07-24 21:57:21 INFO mAARifa v17 starting on 0.0.0.0:8610
+2026-07-24 21:57:21 INFO Superadmin: mbomet@aar.co.ke
+2026-07-24 21:57:21 INFO Database: C:\Projects\Maarifa_updated\db\bqe.sqlite
+2026-07-24 21:57:21 INFO [BACKUP] Scheduler started — daily at 24h intervals

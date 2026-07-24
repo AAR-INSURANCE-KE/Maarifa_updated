@@ -1,0 +1,42 @@
+{
+  "1000000": {
+    "pre_existing": 350000,
+    "congenital": 100000,
+    "ip_dental": 100000,
+    "ip_optical": 100000,
+    "maternity": 75000,
+    "last_expense": 75000
+  },
+  "750000": {
+    "pre_existing": 300000,
+    "congenital": 75000,
+    "ip_dental": 100000,
+    "ip_optical": 100000,
+    "maternity": 75000,
+    "last_expense": 75000
+  },
+  "500000": {
+    "pre_existing": 250000,
+    "congenital": 50000,
+    "ip_dental": 100000,
+    "ip_optical": 100000,
+    "maternity": 75000,
+    "last_expense": 50000
+  },
+  "300000": {
+    "pre_existing": 150000,
+    "congenital": 50000,
+    "ip_dental": 50000,
+    "ip_optical": 50000,
+    "maternity": 50000,
+    "last_expense": 30000
+  },
+  "200000": {
+    "pre_existing": 100000,
+    "congenital": 50000,
+    "ip_dental": 30000,
+    "ip_optical": 30000,
+    "maternity": 40000,
+    "last_expense": 20000
+  }
+}

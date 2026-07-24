@@ -1,0 +1,32 @@
+{
+  "soda_limit": 30000000,
+  "pricing_soda_limit": 80000000,
+  "approval_recipient": "quotations@aar.co.ke",
+  "pricing_users": [
+    "bkaloki@aar.co.ke",
+    "mbomet@aar.co.ke",
+    "mosoro@aar.co.ke",
+    "mkorir@aar.co.ke",
+    "skorir@aar.co.ke",
+    "quotations@aar.co.ke"
+  ],
+  "industry_factors": {
+    "Private": 1.00,
+    "Public Sector / Government": 1.15,
+    "County Government": 1.15,
+    "Education": 1.10,
+    "NGO / Development": 1.05,
+    "Financial Services": 1.00,
+    "Manufacturing": 1.10,
+    "Transport / Logistics": 1.12,
+    "Other": 1.10
+  },
+  "smtp": {
+    "host": "",
+    "port": 587,
+    "sender": "",
+    "username": "",
+    "password": "",
+    "starttls": true
+  }
+}

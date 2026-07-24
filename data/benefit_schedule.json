@@ -1,0 +1,115 @@
+{
+  "_comment": "Corporate inpatient benefit schedule, transcribed from Corporate_Write_Up.docx. Bands are keyed on the OVERALL INPATIENT LIMIT, which is what determines the level of every sub-limit. 'max' is exclusive. value types: number = fixed KES amount; {'pct':50} = percent of the inpatient limit; {'pct':100} = full inpatient limit; string = literal wording printed in the write-up. Sub-limits are always additionally capped at the inpatient limit at render time. EDIT THIS FILE (or the Admin > Master Data screen) rather than editing Python.",
+  "bands": [
+    {"code": "I",    "min": 0,         "max": 500000},
+    {"code": "II",   "min": 500000,    "max": 1000000},
+    {"code": "III",  "min": 1000000,   "max": 2000000},
+    {"code": "IV",   "min": 2000000,   "max": 3000001},
+    {"code": "V",    "min": 3000001,   "max": 5000000},
+    {"code": "VI",   "min": 5000000,   "max": 7000000},
+    {"code": "VII",  "min": 7000000,   "max": 10000000},
+    {"code": "VIII", "min": 10000000,  "max": 999999999999}
+  ],
+  "benefits": [
+    {
+      "key": "cover", "label": "Cover", "section": "inpatient", "order": 10,
+      "values": [{"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}]
+    },
+    {
+      "key": "ward", "label": "_ward", "section": "hidden", "order": 15,
+      "values": ["General Ward", "General Ward", "General Ward", "Private Room", "Private Room", "Private Room", "Private Room", "Private Room"]
+    },
+    {
+      "key": "rc", "label": "Bed / Accommodation", "section": "inpatient", "order": 20,
+      "values": [10000, 10000, 14000, 15000, 15000, 16000, 20000, 25000]
+    },
+    {
+      "key": "lodger", "label": "Lodger Fee", "section": "inpatient", "order": 30,
+      "values": ["Children 12 years and below", "Children 12 years and below", "Children 12 years and below", "Children 12 years and below", "Children 12 years and below", "Children 12 years and below", "Children 12 years and below", "Children 12 years and below"]
+    },
+    {
+      "key": "evac", "label": "Emergency Evacuation (EA)", "section": "inpatient", "order": 40,
+      "values": ["Road & Air Ambulance", "Road & Air Ambulance", "Road & Air Ambulance", "Road & Air Ambulance", "Road & Air Ambulance", "Road & Air Ambulance", "Road & Air Ambulance", "Road & Air Ambulance"]
+    },
+    {
+      "key": "acute", "label": "Acute Illnesses & Accidents", "section": "inpatient", "order": 50,
+      "values": [{"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}]
+    },
+    {
+      "key": "pre", "label": "Pre-existing / Chronic Illnesses", "section": "inpatient", "order": 60,
+      "values": [{"pct": 50}, {"pct": 50}, 500000, 600000, 650000, 750000, 800000, 1100000]
+    },
+    {
+      "key": "transplant", "label": "Organ Transplant", "section": "inpatient", "order": 70,
+      "values": [{"pct": 50}, {"pct": 50}, 500000, 600000, 650000, 750000, 800000, 1100000]
+    },
+    {
+      "key": "newly", "label": "Newly Diagnosed Chronic", "section": "inpatient", "order": 80,
+      "values": [{"pct": 100}, {"pct": 100}, 1500000, 1500000, 2200000, 2500000, 3000000, 3500000]
+    },
+    {
+      "key": "psych", "label": "Psychiatric & Psychological", "section": "inpatient", "order": 90,
+      "values": [{"pct": 50}, 400000, 500000, 750000, 800000, 1000000, 1200000, 1500000]
+    },
+    {
+      "key": "con", "label": "Congenital Conditions", "section": "inpatient", "order": 100,
+      "values": [100000, 100000, 150000, 200000, 200000, 250000, 250000, 300000]
+    },
+    {
+      "key": "neonatal", "label": "Neo-natal & Prematurity", "section": "inpatient", "order": 110,
+      "values": [100000, 100000, 150000, 200000, 200000, 250000, 250000, 300000]
+    },
+    {
+      "key": "csection", "label": "First Ever Emergency C-Section", "section": "inpatient", "order": 120,
+      "values": ["KES 50,000 above maternity limit", "KES 50,000 above maternity limit", "KES 50,000 above maternity limit", "KES 50,000 above maternity limit", "KES 50,000 above maternity limit", "KES 50,000 above maternity limit", "KES 50,000 above maternity limit", "KES 50,000 above maternity limit"]
+    },
+    {
+      "key": "mat_comp", "label": "Maternity Complications", "section": "inpatient", "order": 130,
+      "values": [125000, 125000, 125000, 150000, 150000, 200000, 200000, 200000]
+    },
+    {
+      "key": "dental_ip", "label": "Non-accidental Dental In-patient Illnesses", "section": "inpatient", "order": 140,
+      "values": [250000, 300000, 300000, 400000, 400000, 450000, 500000, 600000]
+    },
+    {
+      "key": "optical_ip", "label": "Non-accidental Optical In-patient Illnesses (incl. laser treatment)", "section": "inpatient", "order": 150,
+      "values": [250000, 300000, 300000, 400000, 400000, 450000, 500000, 600000]
+    },
+    {
+      "key": "accident_dent_opt", "label": "Accident Related Dental & Optical Treatment", "section": "inpatient", "order": 160,
+      "values": [{"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}, {"pct": 100}]
+    },
+    {
+      "key": "prosthesis", "label": "External Prosthesis & External Medical Appliances", "section": "inpatient", "order": 170,
+      "values": [100000, 120000, 150000, 200000, 200000, 250000, 250000, 250000]
+    },
+    {
+      "key": "le", "label": "Last Expense", "section": "inpatient", "order": 180,
+      "values": [50000, 75000, 75000, 100000, 120000, 150000, 200000, 200000]
+    },
+    {
+      "key": "war", "label": "Passive War / Terrorism", "section": "inpatient", "order": 190,
+      "values": [{"pct": 50}, 500000, 1000000, 1500000, 1500000, 1500000, 1500000, 1500000]
+    },
+    {
+      "key": "covid", "label": "Covid-19 (hospitalisation)", "section": "inpatient", "order": 200,
+      "values": ["Up to Pre-existing / Chronic limit", "Up to Pre-existing / Chronic limit", "Up to Pre-existing / Chronic limit", "Up to Pre-existing / Chronic limit", "Up to Pre-existing / Chronic limit", "Up to Pre-existing / Chronic limit", "Up to Pre-existing / Chronic limit", "Up to Pre-existing / Chronic limit"]
+    },
+    {
+      "key": "posthosp", "label": "Post-hospitalisation (28 days)", "section": "inpatient", "order": 210,
+      "values": [30000, 30000, 30000, 30000, 30000, 30000, 30000, 30000]
+    },
+    {
+      "key": "homenursing", "label": "Home Nursing (on pre-authorisation)", "section": "inpatient", "order": 220,
+      "values": ["To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit"]
+    },
+    {
+      "key": "overseas", "label": "Overseas Treatment on Referral", "section": "inpatient", "order": 230,
+      "values": ["To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit", "To the relevant sub-limit"]
+    },
+    {
+      "key": "air", "label": "Air Ticket & Accommodation", "section": "inpatient", "order": 240,
+      "values": [50000, 50000, 70000, 75000, 75000, 75000, 75000, 100000]
+    }
+  ]
+}

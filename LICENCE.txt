@@ -1,0 +1,21 @@
+MERIDIAN — INSURANCE INTELLIGENCE PLATFORM
+Proprietary Software Licence
+
+Copyright (c) 2026 Axion Data Limited
+Registration: PVT-KW199OQJ | Nairobi, Kenya
+
+ALL RIGHTS RESERVED
+
+This software and its source code are the exclusive intellectual property
+of Axion Data Limited. No part of this software may be copied, modified,
+reproduced, distributed, sublicensed, or used to create derivative works
+without the express prior written consent of Axion Data Limited.
+
+This software is licensed, not sold. Use of this software constitutes
+acceptance of the applicable licence agreement between the licensee and
+Axion Data Limited.
+
+Unauthorised copying, deployment, or reverse engineering of this software
+is strictly prohibited and may result in civil and criminal liability.
+
+Contact: info@axiondata.co.ke
